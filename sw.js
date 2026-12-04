@@ -1,5 +1,5 @@
-const APP = 'tokyo-app-ae0eca97', TILES = 'tokyo-tiles'
-const FILES = ["./","./MapScreen-qvkd0SPb.css","./MapScreen-xYveUE3F.js","./heebo-hebrew-wght-normal-BPH8bhzJ.woff2","./heebo-latin-ext-wght-normal-D5vEfs3i.woff2","./heebo-latin-wght-normal-CXdlclQD.woff2","./heebo-math-wght-normal-9gsQVfT-.woff2","./heebo-symbols-wght-normal-CDk8D5aH.woff2","./icon-180.png","./icon-512.png","./index-9dSix5sF.css","./index-CgzeH8kh.js","./index.html","./manifest.webmanifest","./maplibre-gl-worker-Cki2Sq8D.js"]
+const APP = 'tokyo-app-8389a934', TILES = 'tokyo-tiles'
+const FILES = ["./","./MapScreen-A34iqeyM.js","./MapScreen-qvkd0SPb.css","./heebo-hebrew-wght-normal-BPH8bhzJ.woff2","./heebo-latin-ext-wght-normal-D5vEfs3i.woff2","./heebo-latin-wght-normal-CXdlclQD.woff2","./heebo-math-wght-normal-9gsQVfT-.woff2","./heebo-symbols-wght-normal-CDk8D5aH.woff2","./icon-180.png","./icon-512.png","./index-80EOYCqb.js","./index-Bhboquqc.css","./index.html","./manifest.webmanifest","./maplibre-gl-worker-Cki2Sq8D.js","./playpen-sans-hebrew-hebrew-300-normal-B1XIyAxG.woff2","./playpen-sans-hebrew-latin-300-normal-CBOEZBCp.woff2"]
 self.addEventListener('install', e => e.waitUntil(caches.open(APP).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())))
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== APP && k !== TILES).map(k => caches.delete(k)))).then(() => self.clients.claim())))
 self.addEventListener('fetch', e => {
